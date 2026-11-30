@@ -6,7 +6,7 @@ namespace InventoryManager.Core;
 
 public class ReadFile
 {
-    public static readonly string InventoryPath = Path.Combine(AppContext.BaseDirectory, "inventory.csv");
+    public static readonly string InventoryPath = Path.Combine(AppContext.BaseDirectory, "inventory.json");
 
     public static List<Product> Read()
     {

@@ -28,6 +28,7 @@ public static class Main
         }
         else if (result == 2)
         {
+            Console.Clear();
             ModifyProduct.Modifyproduct();
         }
         else if (result == 3)
